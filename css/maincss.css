@@ -38,7 +38,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan-400);outline-o
 .skip:focus{top:12px}
 
 .profile-pic {width: clamp(420px, 28vw, 360px);aspect-ratio: 1 / 1;border-radius: 50%;object-fit: cover;border: 2px solid var(--ivy-500);box-shadow: 0 20px 50px -15px rgba(0, 0, 0, 0.5), 0 0 0 8px var(--ivy-900);transition: transform 0.4s var(--ease), border-color 0.4s var(--ease);}
-.profile-pic:hover {transform: scale(1.2);border-color: var(--cyan-400);}
+.profile-pic:hover {transform: scale(1.05);border-color: var(--cyan-400);}
 @media (max-width: 899px) {
   .hero-media {order: -1;justify-content: flex-start;}}
 
