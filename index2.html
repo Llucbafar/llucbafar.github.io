@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/maincss.css" />
+<title>Lluc Barruguer · Desarrollo de videojuegos y XR</title>
+<meta name="description" content="Portfolio de Lluc Barruguer Fabregat: videojuegos, simulaciones de VR médicas, plantas procedurales y juegos de mesa digitales.">
+<meta name="theme-color" content="#080B0C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lluc Barruguer · Desarrollo de videojuegos y XR">
+<meta property="og:description" content="Construyo juegos y simulaciones que crecen.">
+<meta property="og:image" content="https://llucbafar.github.io/img/Hedera.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='2' width='28' height='28' rx='4' fill='%23080B0C' stroke='%235DBB8A' stroke-width='2'/%3E%3Cpath d='M9 22V10M9 22h7' stroke='%23E8EEEC' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3Cpath d='M20 13c0-4 3-6 6-6 0 4-2 6-6 6z' fill='%235DBB8A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<a class="skip" href="#trabajo" data-en="Skip to content">Saltar al contenido</a>
+<div class="progress" id="progress"></div>
+<svg class="ivy" id="ivy" aria-hidden="true" viewBox="0 0 40 800"><path class="ghost" id="ivyGhost"/><path id="ivyPath"/></svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Lluc Barruguer, inicio"><span class="mono-mark">LB</span><span>Lluc Barruguer</span></a>
+    <ul class="menu" id="menu">
+      <li><a href="#trabajo" data-en="Work">Trabajo</a></li>
+      <li><a href="#sobre-mi" data-en="About">Sobre mí</a></li>
+      <li><a href="#experiencia" data-en="Experience">Experiencia</a></li>
+      <li><a href="#tecnologias" data-en="Tech">Tecnologías</a></li>
+      <li><a href="#contacto" data-en="Contact">Contacto</a></li>
+    </ul>
+    <div class="controls">
+      <button class="chip-btn" id="lang" type="button" aria-label="Cambiar idioma / Change language">EN</button>
+      <button class="chip-btn" id="theme" type="button" aria-label="Cambiar tema / Toggle theme">☾</button>
+      <a class="chip-btn cv-link" href="pdf/CV/CV.pdf" data-en="CV ↓">CV ↓</a>
+      <button class="chip-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero" aria-label="Presentación">
+  <div class="hero-scene" aria-hidden="true">
+    <div class="hero-floor" id="floor"></div>
+    <div class="hero-glow" id="glow"></div>
+  </div>
+
+  <div class="wrap hero-grid">
+    <!-- Columna Izquierda: Textos y botones -->
+    <div class="hero-content">
+      <p class="kicker rv" data-en="Video game &amp; XR development">Desarrollo de videojuegos y XR</p>
+      <h1 class="rv" style="--d:1">Lluc<br>Barruguer<em>.</em></h1>
+      <p class="lead rv" style="--d:2" data-en="I build games and simulations that grow.">Construyo juegos y simulaciones que crecen.</p>
+      <p class="sub rv" style="--d:3" data-en="Graduate in Video Game Design and Development (UJI). Medical VR simulation, procedural plants and digital board games.">Graduado en Diseño y Desarrollo de Videojuegos (UJI). Simulación médica en VR, plantas procedurales y juegos de mesa digitales.</p>
+      <div class="cta rv" style="--d:4">
+        <a class="btn btn-primary" href="#trabajo"><span data-en="See projects">Ver proyectos</span> <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="pdf/CV/CV.pdf" data-en="Download CV">Descargar CV</a>
+      </div>
+    </div>
+
+    <!-- Columna Derecha: Foto de perfil -->
+    <div class="hero-media rv" style="--d:2">
+      <img class="profile-pic" id="profile-pic" src="img/fotoPerfil.JPG" alt="Lluc Barruguer Fabregat">
+    </div>
+  </div>
+
+  <div class="hero-meta" aria-hidden="true">
+    <div class="wrap"><span>Mi portafolio personal</span><span>scroll ↓</span></div>
+  </div>
+</section>
+
+
+<!-- TRABAJO -->
+<section class="s" id="trabajo">
+  <div class="wrap">
+    <p class="label rv"><span class="leaf"></span><span data-en="// 01 — Featured work">// 01 — Trabajo destacado</span></p>
+    <h2 class="rv" data-en="Four projects that show how I work.">Cuatro proyectos que muestran cómo trabajo.</h2>
+
+    <article class="tile glow feature rv">
+      <span class="shine"></span>
+      <a class="thumb" href="https://youtu.be/hr6Lb-LpQk8" target="_blank" rel="noopener"><img src="img/Intubacion.png" alt="Simulación en realidad virtual de una intubación orotraqueal" loading="lazy"></a>
+      <div class="body">
+        <p class="meta">Unity · VR · IUNTI-UJI · 2025</p>
+        <h3 data-en="Orotracheal intubation in VR">Intubación orotraqueal en VR</h3>
+        <p class="d" data-en="A VR environment where medical students are evaluated on performing a correct orotracheal intubation on a patient.">Entorno de realidad virtual donde se evalúa a los alumnos de medicina en la correcta intubación orotraqueal de un paciente.</p>
+        <p class="r" data-en="My role: interface designer, testing, running tests with real doctors. Team: Cristian Hernández Delgado, Sergio Gallardo Vieco.">Mi rol: diseñador de interfaces, testing y pruebas con médicos reales. Equipo: Cristian Hernández Delgado, Sergio Gallardo Vieco.</p>
+        <ul class="tags"><li class="tag">Unity</li><li class="tag">VR</li><li class="tag">UI</li><li class="tag">Testing</li></ul>
+        <div class="links"><a href="https://youtu.be/hr6Lb-LpQk8" target="_blank" rel="noopener"><span data-en="Watch video">Ver vídeo</span> <span>↗</span></a></div>
+      </div>
+    </article>
+
+    <article class="tile glow feature rv">
+      <span class="shine"></span>
+      <a class="thumb" href="https://lluckel.itch.io/tacca" target="_blank" rel="noopener"><img src="img/TrabajoFinalGrado.png" alt="Tacca: simulación procedural del crecimiento de plantas en 3D" loading="lazy"></a>
+      <div class="body">
+        <p class="meta" data-en="Final degree project · UJI · May 2025">Trabajo de Final de Grado · UJI · mayo 2025</p>
+        <h3>Tacca</h3>
+        <p class="d" data-en="Procedural simulation of plant growth in interactive 3D environments.">Simulación procedural del crecimiento de plantas en entornos 3D interactivos.</p>
+        <p class="r" data-en="Supervisor: José Ribelles Miguel.">Tutor: José Ribelles Miguel.</p>
+        <ul class="tags"><li class="tag" data-en="Procedural">Procedural</li><li class="tag">3D</li><li class="tag" data-en="Plants">Plantas</li></ul>
+        <div class="links"><a href="https://lluckel.itch.io/tacca" target="_blank" rel="noopener"><span data-en="Play on itch.io">Probar en itch.io</span> <span>↗</span></a></div>
+      </div>
+    </article>
+
+    <article class="tile glow feature rv">
+      <span class="shine"></span>
+      <a class="thumb" href="https://www.kickstarter.com/projects/35899750/hedera?ref=project_build" target="_blank" rel="noopener"><img src="img/Hedera.png" alt="Hedera, juego de mesa de enredaderas que conquistan un tablero" loading="lazy"></a>
+      <div class="body">
+        <p class="meta" data-en="Board game · Kickstarter · July 2026">Juego de mesa · Kickstarter · julio 2026</p>
+        <h3>Hedera</h3>
+        <p class="d" data-en="My own board game: build the board and conquer territory, simulating a wall where climbing plants grow.">Mi propio juego de mesa: creación del tablero y conquista del territorio, simulando una pared donde crecen plantas enredaderas.</p>
+        <p class="r" data-en="Created and published on Kickstarter after trying to enter Incubarte 2026.">Creado y publicado en Kickstarter tras intentar entrar en Incubarte 2026.</p>
+        <ul class="tags"><li class="tag" data-en="Game design">Diseño de juego</li><li class="tag" data-en="Board game">Juego de mesa</li><li class="tag">Kickstarter</li></ul>
+        <div class="links">
+          <a href="https://www.kickstarter.com/projects/35899750/hedera?ref=project_build" target="_blank" rel="noopener"><span>Kickstarter</span> <span>↗</span></a>
+          <a href="pdf/Hedera/InstruccionesVertical.pdf" target="_blank" rel="noopener"><span data-en="Rules (PDF)">Instrucciones (PDF)</span> <span>↗</span></a>
+        </div>
+      </div>
+    </article>
+
+    <article class="tile glow feature rv">
+      <span class="shine"></span>
+      <a class="thumb" href="https://youtu.be/VobMKEun5K0?si=DnBBGFEZ9KD9APfG" target="_blank" rel="noopener"><img src="img/PirateKing.png" alt="Pirate King, versión digital del juego de mesa de Boqueron Games" loading="lazy"></a>
+      <div class="body">
+        <p class="meta">Unity · Boqueron Games · <span data-en="in development">en desarrollo</span></p>
+        <h3 data-en="Pirate King, digital version">Pirate King, versión digital</h3>
+        <p class="d" data-en="Digital adaptation of Boqueron Games' deck-building, push-your-luck board game, where only the boldest take the victory.">Digitalización del juego de mesa de construcción de mazos y tentar a la suerte de Boqueron Games, en el que solo el más atrevido se lleva la victoria.</p>
+        <p class="r" data-en="My role: project leader, project manager, interface designer. With Ferran Borrás Bolinches.">Mi rol: project leader, project manager y diseñador de interfaces. Junto a Ferran Borrás Bolinches.</p>
+        <ul class="tags"><li class="tag">Unity</li><li class="tag" data-en="Digital board game">Juego de mesa digital</li><li class="tag" data-en="Management">Gestión</li></ul>
+        <div class="links"><a href="https://youtu.be/VobMKEun5K0?si=DnBBGFEZ9KD9APfG" target="_blank" rel="noopener"><span data-en="Watch video">Ver vídeo</span> <span>↗</span></a></div>
+      </div>
+    </article>
+
+    <p class="more-title rv" data-en="// More projects">// Más proyectos</p>
+    <div class="grid g3">
+      <article class="tile glow rv"><span class="shine"></span>
+        <a class="thumb" href="https://kiskidiego.itch.io/teresa-del-negro-al-verde" target="_blank" rel="noopener"><img src="img/TeresaDelNegroAlVerde.png" alt="Teresa: Del Negro al Verde, proyecto con el ayuntamiento de Teresa" loading="lazy"></a>
+        <div class="body"><p class="meta" data-en="Jan 2024 · UJI">Enero 2024 · UJI</p><h3>Teresa: Del Negro al Verde</h3>
+        <p class="d" data-en="Collaboration between the Universitat Jaume I and the town council of Teresa. Role: project leader, interface designer, documentation.">Colaboración entre la Universitat Jaume I y el ayuntamiento de Teresa. Rol: project leader, diseñador de interfaces y documentalista.</p>
+        <div class="links"><a href="https://kiskidiego.itch.io/teresa-del-negro-al-verde" target="_blank" rel="noopener"><span>itch.io</span> <span>↗</span></a></div></div></article>
+      <article class="tile glow rv" style="--d:1"><span class="shine"></span>
+        <a class="thumb" href="https://lluckel.itch.io/la-hamburguesa-perfecta" target="_blank" rel="noopener"><img src="img/LaHamburguesaPerfecta.png" alt="La Hamburguesa Perfecta, juego con personajes autónomos" loading="lazy"></a>
+        <div class="body"><p class="meta" data-en="Oct 2024 · UJI">Octubre 2024 · UJI</p><h3>La Hamburguesa Perfecta</h3>
+        <p class="d" data-en="Autonomous character generation in a simple project. Role: project leader, level designer, character modeler, animator.">Generación de personajes autónomos con inteligencia artificial. Rol: project leader, level designer, modelador de personajes y animador.</p>
+        <div class="links"><a href="https://lluckel.itch.io/la-hamburguesa-perfecta" target="_blank" rel="noopener"><span>itch.io</span> <span>↗</span></a></div></div></article>
+      <article class="tile glow rv" style="--d:2"><span class="shine"></span>
+        <a class="thumb" href="PortafolioCarteles.html"><img src="img/PortafolioPosters.png" alt="Portfolio de carteles y posters diseñados por Lluc" loading="lazy"></a>
+        <div class="body"><p class="meta" data-en="Active">Activo</p><h3 data-en="Posters and graphic design">Carteles y diseño gráfico</h3>
+        <p class="d" data-en="Posters and the LinkTree for Trinquet Gastro-Bar Burriana, which hosts special dinners almost every Friday.">Carteles y LinkTree de Trinquet Gastro-Bar Burriana, que organiza cenas especiales casi cada viernes.</p>
+        <div class="links"><a href="PortafolioCarteles.html"><span data-en="See posters">Ver carteles</span> <span>→</span></a></div></div></article>
+      <article class="tile glow rv"><span class="shine"></span>
+        <div class="body"><p class="meta" data-en="Unity · Jul 2025 · IUNTI-UJI">Unity · julio 2025 · IUNTI-UJI</p><h3 data-en="Clinical cases and teaching evaluation">Casos clínicos y evaluación docente</h3>
+        <p class="d" data-en="Clinical simulation based on practical cases, so students apply theory in a controlled digital environment.">Simulación clínica basada en casos prácticos para que el alumno aplique la teoría en un entorno digital controlado.</p>
+        <div class="links"><a href="pdf/Aplicacion%20Medicina/DocumentoExplicativoGuiaUsuarioParaElUsoDeLaAplicacionDelGradoDeMedicina.pdf" target="_blank" rel="noopener"><span data-en="User guide (PDF)">Guía de usuario (PDF)</span> <span>↗</span></a></div></div></article>
+      <article class="tile glow rv" style="--d:1"><span class="shine"></span>
+        <div class="body"><p class="meta" data-en="Godot · Nov 2025 · IUNTI-UJI">Godot · noviembre 2025 · IUNTI-UJI</p><h3 data-en="ECG evaluation">Evaluación de un ECG</h3>
+        <p class="d" data-en="Evaluates medical students on correct electrode placement for an electrocardiogram on different human bodies.">Evalúa a los alumnos de medicina en el correcto posicionamiento de los electrodos de un electrocardiograma en distintos cuerpos humanos.</p>
+        <div class="links"><a href="pdf/ECGProyect/GameDesignDocumentPlaceECG.pdf" target="_blank" rel="noopener"><span data-en="Game design doc (PDF)">Documento de diseño (PDF)</span> <span>↗</span></a></div></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE MÍ -->
+<section class="s" id="sobre-mi">
+  <div class="wrap">
+    <p class="label rv"><span class="leaf"></span><span data-en="// 02 — About me">// 02 — Sobre mí</span></p>
+    <h2 class="rv" data-en="I like systems that grow.">Me gustan los sistemas que crecen.</h2>
+    <div class="about">
+      <div class="rv">
+        <p data-en="I graduated in <strong>Video Game Design and Development</strong> at the Universitat Jaume I in Castelló. Before that I spent a year studying Industrial Design and Product Development Engineering at the same university, until I decided to study what truly drove me.">Soy graduado en <strong>Diseño y Desarrollo de Videojuegos</strong> por la Universitat Jaume I de Castelló. Antes estudié un año Ingeniería en Diseño Industrial y Desarrollo de Productos en la misma universidad, hasta que decidí estudiar lo que de verdad me llenaba.</p>
+        <p data-en="I work on <strong>medical training simulations</strong> with the IUNTI-UJI, on the digital version of a board game with Boqueron Games, and on my own projects like Hedera.">He trabajado en <strong>simulaciones de formación médica</strong> con el INTI-UJI, en la versión digital de un juego de mesa con Boqueron Games y en proyectos propios como Hedera.</p>
+        <p data-en="From the procedural plants of Tacca to a board where vines conquer a wall, I keep coming back to the same idea: simple rules that grow into something complex.">De las plantas procedurales de Tacca a un tablero donde las enredaderas conquistan una pared, vuelvo siempre a la misma idea: reglas simples que crecen hasta convertirse en algo complejo.</p>
+      </div>
+      <div class="cells rv" style="--d:2">
+        <div class="cell"><span class="co">A1</span><h3 data-en="Video games">Videojuegos</h3><p data-en="What I studied, what I play and what I build.">Lo que estudio, lo que juego y lo que construyo.</p></div>
+        <div class="cell"><span class="co">A2</span><h3 data-en="Board games">Juegos de mesa</h3><p data-en="Rules, tension and a table full of people.">Reglas, tensión y una mesa llena de gente.</p></div>
+        <div class="cell"><span class="co">B1</span><h3 data-en="Virtual reality">Realidad virtual</h3><p data-en="Interfaces you can step into.">Interfaces en las que puedes entrar.</p></div>
+        <div class="cell"><span class="co">B2</span><h3 data-en="Plants">Plantas</h3><p data-en="Growth, patience and natural patterns.">Crecimiento, paciencia y patrones naturales.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCIA -->
+<section class="s" id="experiencia">
+  <div class="wrap">
+    <p class="label rv"><span class="leaf"></span><span data-en="// 03 — Experience">// 03 — Experiencia</span></p>
+    <h2 class="rv" data-en="Where I have been building.">Dónde he estado construyendo.</h2>
+    <ol class="tl">
+      <li class="rv"><span class="when" data-en="2026 · In development">2026 · Freelance</span><h3>Boqueron Games</h3>
+        <p data-en="Digital version of Pirate King in Unity. Project leader, project manager and interface designer.">Versión digital de Pirate King en Unity. Project leader, project manager y diseñador de interfaces.</p></li>
+      <li class="rv"><span class="when" data-en="2025 – 2026">2025 – 2026</span><h3 data-en="IUNTI-UJI · Medical simulation">IUNTI-UJI · Simulación médica</h3>
+        <p data-en="Clinical cases and teaching evaluation (Unity), ECG evaluation (Godot) and orotracheal intubation in VR (Unity), for the Medicine degree.">Casos clínicos y evaluación docente (Unity), evaluación de un ECG (Godot) e intubación orotraqueal en VR (Unity), para el Grado de Medicina de la Universidad Jaume I.</p></li>
+      <li class="rv"><span class="when" data-en="Active">Activo</span><h3>Trinquet Gastro-Bar Burriana</h3>
+        <p data-en="Poster design and management of the venue's LinkTree.">Diseño de carteles y gestión del LinkTree del local.</p>
+        <p><a href="https://linktr.ee/trinquetgastrobar" target="_blank" rel="noopener">linktr.ee/trinquetgastrobar ↗</a></p></li>
+      <li class="rv"><span class="when" data-en="May 2025">Mayo 2025</span><h3 data-en="Final degree project · Tacca">Trabajo de Final de Grado · Tacca</h3>
+        <p data-en="Procedural simulation of plant growth in interactive 3D environments, supervised by José Ribelles Miguel.">Simulación procedural del crecimiento de plantas en entornos 3D interactivos, tutorizada por José Ribelles Miguel.</p></li>
+      <li class="rv"><span class="when" data-en="Education">Estudios</span><h3 data-en="Degree in Video Game Design and Development · UJI">Grado en Diseño y Desarrollo de Videojuegos · UJI</h3>
+        <p data-en="Group projects with real clients and roles such as project leader, level designer and interface designer.">Proyectos en grupo con clientes reales y roles como project leader, level designer y diseñador de interfaces.</p></li>
+    </ol>
+    <details class="beyond rv">
+      <summary data-en="Beyond the code">Más allá del código</summary>
+      <div class="in-d">
+        <div><h3>UEFA C · <span data-en="Nov 2026">Nov 2026</span></h3><p class="d" data-en="Football 8 coaching licence (Comunitat Valenciana). Goalkeeper coach at CD Burriana, running the club's goalkeeper training for the 2026/2027 season.">Título para entrenar Fútbol 8 (Comunitat Valenciana). Entrenador de porteros del CD Burriana, a cargo de los entrenamientos de porteros de todo el club en la temporada 2026/2027.</p></div>
+        <div><h3 data-en="Cursos On-Line">Cursos en linea</h3><p class="d" data-en="Online courses completed independently—mostly provided by BIGSCHOOL—covering Cybersecurity and Ethical Hacking, AI Development, and Digital Marketing.">Cursos en linea que se han realizado de forma autónoma. Mayoritariamente facilitados por BIGSCHOOL. Ciberseguridad y Hacking Ético, Desarrollo con IA y Marketing Digital</p>
+          <div class="links"><a href="pdf/certificados en linea/certificados on-line - Documentos de Google.pdf" target="_blank" rel="noopener"><span data-en="Verified CV">Diplomas</span> <span>↗</span></a></div></div>
+        <div><h3 data-en="Trades bootcamp · Sep – Oct 2026">Bootcamp de oficios · sep – oct 2026</h3><p class="d" data-en="Intensive online training with Kämpe to work as an assistant in electrical, plumbing and HVAC installations. Profile verified by professionals.">Formación intensiva online con Kämpe para trabajar como ayudante en instalaciones eléctricas, de fontanería y climatización. Perfil verificado por profesionales.</p>
+          <div class="links"><a href="https://dashboard-kampe.onrender.com/cv/lluc_barruguer_fabregat_10112400?src=app" target="_blank" rel="noopener"><span data-en="Verified CV">CV verificado</span> <span>↗</span></a></div></div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- TECNOLOGÍAS -->
+<section class="s" id="tecnologias">
+  <div class="wrap">
+    <p class="label rv"><span class="leaf"></span><span data-en="// 04 — Tech">// 04 — Tecnologías</span></p>
+    <h2 class="rv" data-en="Tools I work with.">Herramientas con las que trabajo.</h2>
+    <div class="tech rv">
+      <div class="row"><span class="k" data-en="Engines">Motores</span><div class="chips"><span class="chip">Unity</span><span class="chip">Godot</span></div></div>
+      <!-- Añade aquí tus lenguajes de programación (C#, GDScript...) -->
+      <div class="row"><span class="k" data-en="Art &amp; 3D">Arte y 3D</span><div class="chips"><span class="chip">3ds Max</span><span class="chip">Krita</span><span class="chip">Illustrator</span></div></div>
+      <div class="row"><span class="k" data-en="Video">Vídeo</span><div class="chips"><span class="chip">Adobe Premiere</span></div></div>
+      <div class="row"><span class="k" data-en="Workflow">Flujo</span><div class="chips"><span class="chip">GitHub</span></div></div>
+      <div class="row"><span class="k" data-en="Languages">Idiomas</span><div class="chips"><span class="chip" data-en="Spanish · native">Español · nativo</span><span class="chip" data-en="Valencian · native">Valenciano · nativo</span><span class="chip" data-en="English · B2">Inglés · B2</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="s contact" id="contacto">
+  <div class="wrap">
+    <p class="label rv"><span class="leaf"></span><span data-en="// 05 — Contact">// 05 — Contacto</span></p>
+    <h2 class="rv" data-en="Shall we build something together?">¿Construimos algo juntos?</h2>
+    <div class="mail-row rv">
+      <a class="btn btn-primary" id="mailBtn" href="#contacto"><span data-en="Write to me">Escríbeme</span> <span class="arr">→</span></a>
+      <button class="btn btn-ghost" id="copyBtn" type="button"><span data-en="Copy email">Copiar correo</span></button>
+      <span class="toast" id="toast" role="status" data-en="Copied">Copiado</span>
+    </div>
+    <div class="social rv">
+      <a href="https://github.com/llucbafar" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://lluckel.itch.io" target="_blank" rel="noopener">itch.io ↗</a>
+      <a href="https://www.kickstarter.com/projects/35899750/hedera?ref=project_build" target="_blank" rel="noopener">Kickstarter ↗</a>
+      <a href="pdf/CV/CV.pdf" data-en="CV (PDF) ↓">CV (PDF) ↓</a>
+    </div>
+    <noscript><p class="d">llucbafar [arroba] gmail.com</p></noscript>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="year"></span> Lluc Barruguer Fabregat</span><span>Grid &amp; Growth</span></div></footer>
+<script src="js/mainjs.js"></script>
+</body>
+</html>
